@@ -1,10 +1,10 @@
 # Benvenuto alla wiki di BlaBlaFood!
 
 ## Membri:
-* Andreatta Giulia
-* Bragante Andrea
-* Cenzato Giovanni
-* Gheda Roberto
+* Andreatta Giulia - Giunsky
+* Bragante Andrea - bragg13
+* Cenzato Giovanni - GiovanniCenzato
+* Gheda Roberto - r-gheda
 
 ## Definizione di Done:
 --da scrivere
