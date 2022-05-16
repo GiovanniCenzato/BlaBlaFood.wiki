@@ -20,7 +20,7 @@ Heroku
 ## Organizzazione repo
 
 ## Strategia di branching
-La strategia che abbiamo deciso di adottare è la Feature branch in quanto ogni componente viene sviluppata in un branch a parte, le diverse User Story hanno dei branch a sé stanti in quanto saranno delle feature implementabili. Al completamento dello sviluppo delle diverse User Story verrà effettuato il merge con il main branch.
+La strategia che abbiamo deciso di adottare è la Feature branch in quanto ogni componente viene sviluppata in un branch a parte, le diverse User Story hanno dei branch a sé stanti in quanto saranno delle feature implementabili. Al completamento dello sviluppo delle diverse User Story verrà effettuato il merge con il main branch. 
 
 ## Link al product backlog
 [Link](https://docs.google.com/document/d/1VOvWqTBlN6zifJI0sLAhX8TiAcLS_A--9tDKTukR9as/edit?usp=sharing)
@@ -35,7 +35,7 @@ Un determinato lavoro si intende completato quando:
 1. accettazione del product owner
 1. il tutto deve essere inviato al suo ramo specifico
 1. deve avvenire l’unione al ramo master
-1. check finale per garantire correttezza dell’elaborato dell’inserimento
+1. check finale per garantire correttezza dell’inserimento dell'elaborato
 
 
 # Sezione Sprint #1
