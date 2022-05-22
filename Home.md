@@ -9,11 +9,10 @@
 BlaBlaFood è un'applicazione che fornisce un metodo alternativo per consumare un pasto e conoscere persone.
 Il nostro progetto si basa sulla progettazione di una web app dove è possibile condividere dei post con la community dove viene proposto un pranzo o una cena, da consumare a casa del ‘cuoco’ o da asporto.
 
-## Link alla repository
-(https://github.com/GiovanniCenzato/BlaBlaFood.git)
+## Links
+[GitHub](https://github.com/GiovanniCenzato/BlaBlaFood.git)
 
-Apihary
-(https://gentle-headland-81014.herokuapp.com/)
+[Apihary](https://gentle-headland-81014.herokuapp.com/)
 
 Heroku
 
