@@ -10,9 +10,9 @@ BlaBlaFood è un'applicazione che fornisce un metodo alternativo per consumare u
 Il nostro progetto si basa sulla progettazione di una web app dove è possibile condividere dei post con la community dove viene proposto un pranzo o una cena, da consumare a casa del ‘cuoco’ o da asporto.
 
 ## Links
-[GitHub](https://github.com/GiovanniCenzato/BlaBlaFood.git)
+[GitHub](https://github.com/GiovanniCenzato/BlaBlaFood.git) https://github.com/GiovanniCenzato/BlaBlaFood.git
 
-[Apihary](https://blablafood.docs.apiary.io/)
+[Apiary](https://blablafood.docs.apiary.io/) https://blablafood.docs.apiary.io/
 
 
 
