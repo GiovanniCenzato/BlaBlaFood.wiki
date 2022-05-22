@@ -10,9 +10,10 @@ BlaBlaFood è un'applicazione che fornisce un metodo alternativo per consumare u
 Il nostro progetto si basa sulla progettazione di una web app dove è possibile condividere dei post con la community dove viene proposto un pranzo o una cena, da consumare a casa del ‘cuoco’ o da asporto.
 
 ## Link alla repository
-[Link](https://github.com/GiovanniCenzato/BlaBlaFood.git)
+(https://github.com/GiovanniCenzato/BlaBlaFood.git)
 
 Apihary
+(https://gentle-headland-81014.herokuapp.com/)
 
 Heroku
 
@@ -23,7 +24,7 @@ Heroku
 La strategia che abbiamo deciso di adottare è la Feature branch in quanto ogni componente viene sviluppata in un branch a parte, ossia le diverse User Story hanno dei branch a sé stanti perché saranno delle feature implementabili. Al completamento dello sviluppo delle diverse User Story verrà effettuato il merge con il main branch.
 
 ## Link al product backlog
-[Link] [Milestone #4](https://docs.google.com/document/d/1VOvWqTBlN6zifJI0sLAhX8TiAcLS_A--9tDKTukR9as/edit?usp=sharing)
+[Milestone #4](https://docs.google.com/document/d/1VOvWqTBlN6zifJI0sLAhX8TiAcLS_A--9tDKTukR9as/edit?usp=sharing)
 
 ## Definizione di Done
 Un determinato lavoro si intende completato quando: 
@@ -47,19 +48,21 @@ Durante questo Sprint il nostro goal è presentare un’applicativo web funziona
 ## Sprint Planning
 Durante il meeting per la pianificazione dello sprint abbiamo analizzato i dettagli di ogni singola User Story cercando di capire come realizzarla e stimando assieme l’effort di ognuna, in termine di story points. Inizialmente abbiamo pianificato le ore di lavoro che avremmo avuto a disposizione durante lo Sprint, poi abbiamo dato una definizione di ‘Done’ e ‘Sprint Goal’ in modo tale da specificare come e cosa vogliamo portare a termine alla fine di questo Sprint. Dopo aver discusso e chiarito tutti i nostri dubbi abbiamo steso il documento [Backlog](https://docs.google.com/spreadsheets/d/1Mkq0kpk8K_n4UIf7wJa3c3Z0arZav3nGYQzsjbVTN8w/edit?usp=sharing) dove si può visionare la tabella di Product Backlog completa, lo Sprint Backlog e la Burndown Chart.
 
-[Link A Sprint#1 BackLog](https://docs.google.com/document/d/1CvWANGbBox7zwNVU3CcYaxTfXqdfK_JYU-0Dov4Du-Y/edit?usp=sharing)
-
 ## Test cases
-[Link a spreadsheet testcases](https://docs.google.com/spreadsheets/d/1ibpbQ8pTp4-JbH0tQnFGFXxjbX8zhCF06jXRFf5MqDs/edit?usp=sharing)
+Link al documento contenente i test cases per lo Sprint#1: [Test Cases](https://docs.google.com/spreadsheets/d/1ibpbQ8pTp4-JbH0tQnFGFXxjbX8zhCF06jXRFf5MqDs/edit?usp=sharing)
 
 ## Sprint review
---da commentare
+Il prototipo su cui abbiamo lavorato possiede tutte le features descritte nel goal di questo sprint. Siamo riusciti a valutare in modo accurato il lavoro richiesto e non abbiamo avanzato tempo per lavorare su altri task. La demo che abbiamo realizzato sa così rispecchiare, sia da un punto tecnico che grafico, l'uso complessivo della nostra web app inteso nel backlog.
+Prevediamo che le user stories mancanti saranno un’estensione di ciò che abbiamo già prodotto e finalizzeranno il progetto in maniera totale.
 
 ## Product BackLog refinement
---da scrivere
+Il backlog non ha subito grandi modifiche durante questo sprint in quanto è stato analizzato approfonditamente nella parte iniziale. Infatti le user stories su cui abbiamo ancora alcuni dubbi rappresentano parti meno essenziali della web app su cui ci concentreremo durante il secondo sprint.
+Gli aspetti su cui abbiamo più discusso sono di natura grafica come il fatto di unire in un’unica pagina i form di accesso e registrazione utente e altre piccole accortezze come i campi da richiedere durante la compilazione del form per la creazione dell’annuncio.
 
 ## Sprint Retrospective
---da scrivere
+Durante lo sviluppo del progetto abbiamo separato il carico di lavoro in modo tale che due di noi si concentrassero maggiormente nei task di back end, mentre gli altri due in quelli di front end. Questa spartizione però non è stata netta, in quanto uno degli obiettivi del progetto è aiutare tutti i membri del gruppo ad espandere le proprie conoscenze anche al di fuori della propria specializzazione. 
+Per rendere il nostro lavoro più veloce ed efficiente sarebbe stato utile organizzarci meglio nell'ordine in cui sviluppare certe features, infatti a volte è capitato di non poter passare immediatamente alla fase di testing perchè parte delle task non erano ancora funzionanti.
+In generale siamo riusciti a collaborare in maniera efficace tenendoci in contatto quotidianamente, attraverso la piattaforma Telegram per dubbi veloci e con Discord per fare dei brevi Daily Scrum mattutini così da capire cosa era stato svolto il giorno precedente e come pianificare l’odierno.
 
 # Sezione Sprint #2
 
