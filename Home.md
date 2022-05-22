@@ -18,6 +18,9 @@ Il nostro progetto si basa sulla progettazione di una web app dove è possibile 
 
 # Sezione Generale
 ## Organizzazione repo
+Nella Repository sono presenti due cartelle: ‘app’ e ‘public’.
+In ‘app’ ci sono i file che compongono il back end e troviamo al suo interno altre due cartelle: ‘api’, contenente le api della web app, e ‘models’, contenente i file javascript che rappresentano i modelli che verranno in seguito caricati sul database.
+Invece all’interno della cartella ‘public’ sono presenti i  file html che servono da front end.
 
 ## Strategia di branching
 La strategia che abbiamo deciso di adottare è la Feature branch in quanto ogni componente viene sviluppata in un branch a parte, ossia le diverse User Story hanno dei branch a sé stanti perché saranno delle feature implementabili. Al completamento dello sviluppo delle diverse User Story verrà effettuato il merge con il main branch.
