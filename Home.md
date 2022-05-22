@@ -14,7 +14,11 @@ Il nostro progetto si basa sulla progettazione di una web app dove è possibile 
 
 [Apiary](https://blablafood.docs.apiary.io/) https://blablafood.docs.apiary.io/
 
+[Milestone #4](https://docs.google.com/document/d/1VOvWqTBlN6zifJI0sLAhX8TiAcLS_A--9tDKTukR9as/edit?usp=sharing) https://docs.google.com/document/d/1VOvWqTBlN6zifJI0sLAhX8TiAcLS_A--9tDKTukR9as
 
+[Backlog](https://docs.google.com/spreadsheets/d/1Mkq0kpk8K_n4UIf7wJa3c3Z0arZav3nGYQzsjbVTN8w/edit?usp=sharing) https://docs.google.com/spreadsheets/d/1Mkq0kpk8K_n4UIf7wJa3c3Z0arZav3nGYQzsjbVTN8w/edit?usp=sharing
+
+[Test Cases](https://docs.google.com/spreadsheets/d/1ibpbQ8pTp4-JbH0tQnFGFXxjbX8zhCF06jXRFf5MqDs/edit?usp=sharing) https://docs.google.com/spreadsheets/d/1ibpbQ8pTp4-JbH0tQnFGFXxjbX8zhCF06jXRFf5MqDs/edit?usp=sharing
 
 # Sezione Generale
 ## Organizzazione repo
@@ -26,7 +30,7 @@ Invece all’interno della cartella ‘public’ sono presenti i  file html che 
 La strategia che abbiamo deciso di adottare è la Feature branch in quanto ogni componente viene sviluppata in un branch a parte, ossia le diverse User Story hanno dei branch a sé stanti perché saranno delle feature implementabili. Al completamento dello sviluppo delle diverse User Story verrà effettuato il merge con il main branch.
 
 ## Link al product backlog
-[Milestone #4](https://docs.google.com/document/d/1VOvWqTBlN6zifJI0sLAhX8TiAcLS_A--9tDKTukR9as/edit?usp=sharing)
+[Milestone #4](https://docs.google.com/document/d/1VOvWqTBlN6zifJI0sLAhX8TiAcLS_A--9tDKTukR9as/edit?usp=sharing) 
 
 ## Definizione di Done
 Un determinato lavoro si intende completato quando: 
