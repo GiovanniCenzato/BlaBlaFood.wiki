@@ -20,10 +20,10 @@ Heroku
 ## Organizzazione repo
 
 ## Strategia di branching
-La strategia che abbiamo deciso di adottare è la Feature branch in quanto ogni componente viene sviluppata in un branch a parte, le diverse User Story hanno dei branch a sé stanti in quanto saranno delle feature implementabili. Al completamento dello sviluppo delle diverse User Story verrà effettuato il merge con il main branch. 
+La strategia che abbiamo deciso di adottare è la Feature branch in quanto ogni componente viene sviluppata in un branch a parte, ossia le diverse User Story hanno dei branch a sé stanti perché saranno delle feature implementabili. Al completamento dello sviluppo delle diverse User Story verrà effettuato il merge con il main branch.
 
 ## Link al product backlog
-[Link](https://docs.google.com/document/d/1VOvWqTBlN6zifJI0sLAhX8TiAcLS_A--9tDKTukR9as/edit?usp=sharing)
+[Link] [Milestone #4](https://docs.google.com/document/d/1VOvWqTBlN6zifJI0sLAhX8TiAcLS_A--9tDKTukR9as/edit?usp=sharing)
 
 ## Definizione di Done
 Un determinato lavoro si intende completato quando: 
@@ -41,11 +41,11 @@ Un determinato lavoro si intende completato quando:
 # Sezione Sprint #1
 
 ## Goal
-Durante questo Sprint il nostro goal è presentare un’applicativo web funzionante, con relativa documentazione, che comprenda le funzionalità più importanti. In particolare il sistema di gestione degli utenti (quindi la creazione di un account e i meccanismi di login/logout) e di gestione degli annunci per garantire l’utilizzo base dell’app. Quest’ultimo obiettivo comprende la possibilità di pubblicare un annuncio, di rispondervi e di vedere quelli disponibili. Le user story che vogliamo portare a termine sono le prime 8 in ordine di importanza (elenco ordinato presente nella Milestone#4).  
+Durante questo Sprint il nostro goal è presentare un’applicativo web funzionante, con relativa documentazione, che comprenda le funzionalità più importanti. In particolare il sistema di gestione degli utenti (quindi la creazione di un account e i meccanismi di login/logout) e degli annunci, per garantire l’utilizzo base dell’app. Quest’ultimo obiettivo comprende la possibilità di pubblicare un annuncio, di rispondervi e di vedere quelli disponibili. Le user story che vogliamo portare a termine sono le prime 8 in ordine di importanza (elenco ordinato presente nella Milestone#4).  
 
 
 ## Sprint Planning
-Durante il meeting per la pianificazione dello sprint abbiamo analizzato i dettagli di ogni singola User Story cercando di capire come realizzarla e stimando assieme l’effort di ognuna, in termine story points. Inizialmente abbiamo pianificato le ore di lavoro che avremmo avuto a disposizione durante lo Sprint, poi abbiamo dato una definizione di ‘Done’ e ‘Sprint Goal’ in modo tale da specificare come e cosa vogliamo portare a termine alla fine di questo Sprint. Dopo aver discusso e chiarito tutti i nostri dubbi abbiamo steso il documento Sprint#1 BackLog dove si può visionare la tabella di Product Backlog completa, lo Sprint Backlog e la Burndown Chart. 
+Durante il meeting per la pianificazione dello sprint abbiamo analizzato i dettagli di ogni singola User Story cercando di capire come realizzarla e stimando assieme l’effort di ognuna, in termine di story points. Inizialmente abbiamo pianificato le ore di lavoro che avremmo avuto a disposizione durante lo Sprint, poi abbiamo dato una definizione di ‘Done’ e ‘Sprint Goal’ in modo tale da specificare come e cosa vogliamo portare a termine alla fine di questo Sprint. Dopo aver discusso e chiarito tutti i nostri dubbi abbiamo steso il documento [Backlog](https://docs.google.com/spreadsheets/d/1Mkq0kpk8K_n4UIf7wJa3c3Z0arZav3nGYQzsjbVTN8w/edit?usp=sharing) dove si può visionare la tabella di Product Backlog completa, lo Sprint Backlog e la Burndown Chart.
 
 [Link A Sprint#1 BackLog](https://docs.google.com/document/d/1CvWANGbBox7zwNVU3CcYaxTfXqdfK_JYU-0Dov4Du-Y/edit?usp=sharing)
 
