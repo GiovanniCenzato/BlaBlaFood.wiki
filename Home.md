@@ -14,7 +14,7 @@ Il nostro progetto si basa sulla progettazione di una web app dove è possibile 
 
 [Apihary](https://blablafood.docs.apiary.io/)
 
-[Heroku](https://gentle-headland-81014.herokuapp.com/)
+
 
 # Sezione Generale
 ## Organizzazione repo
