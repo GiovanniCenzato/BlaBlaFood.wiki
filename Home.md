@@ -10,15 +10,15 @@ BlaBlaFood è un'applicazione che fornisce un metodo alternativo per consumare u
 Il nostro progetto si basa sulla progettazione di una web app dove è possibile condividere dei post con la community dove viene proposto un pranzo o una cena, da consumare a casa del ‘cuoco’ o da asporto.
 
 ## Links
-[GitHub](https://github.com/GiovanniCenzato/BlaBlaFood.git) - https://github.com/GiovanniCenzato/BlaBlaFood.git
+[GitHub](https://github.com/GiovanniCenzato/BlaBlaFood.git)
 
-[Apiary](https://blablafood.docs.apiary.io/) - https://blablafood.docs.apiary.io/
+[Apiary](https://blablafood.docs.apiary.io/)
 
-[Milestone #4](https://docs.google.com/document/d/1VOvWqTBlN6zifJI0sLAhX8TiAcLS_A--9tDKTukR9as/edit?usp=sharing) - https://docs.google.com/document/d/1VOvWqTBlN6zifJI0sLAhX8TiAcLS_A--9tDKTukR9as
+[Milestone #4](https://docs.google.com/document/d/1VOvWqTBlN6zifJI0sLAhX8TiAcLS_A--9tDKTukR9as/edit?usp=sharing)
 
-[Backlog](https://docs.google.com/spreadsheets/d/1Mkq0kpk8K_n4UIf7wJa3c3Z0arZav3nGYQzsjbVTN8w/edit?usp=sharing) -  https://docs.google.com/spreadsheets/d/1Mkq0kpk8K_n4UIf7wJa3c3Z0arZav3nGYQzsjbVTN8w/edit?usp=sharing
+[Backlog](https://docs.google.com/spreadsheets/d/1Mkq0kpk8K_n4UIf7wJa3c3Z0arZav3nGYQzsjbVTN8w/edit?usp=sharing)
 
-[Test Cases](https://docs.google.com/spreadsheets/d/1ibpbQ8pTp4-JbH0tQnFGFXxjbX8zhCF06jXRFf5MqDs/edit?usp=sharing) -  https://docs.google.com/spreadsheets/d/1ibpbQ8pTp4-JbH0tQnFGFXxjbX8zhCF06jXRFf5MqDs/edit?usp=sharing
+[Test Cases](https://docs.google.com/spreadsheets/d/1ibpbQ8pTp4-JbH0tQnFGFXxjbX8zhCF06jXRFf5MqDs/edit?usp=sharing)
 
 # Sezione Generale
 ## Organizzazione repo
