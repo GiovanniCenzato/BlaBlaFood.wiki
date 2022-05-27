@@ -83,7 +83,7 @@ Commenti
 [Link A Sprint BackLog]()
 
 ## Test cases
-[Link a spreadsheet testcases]()
+Link al documento contenente i test cases per lo Sprint#2: [Test Cases]()
 
 ## Sprint review
 --da commentare
