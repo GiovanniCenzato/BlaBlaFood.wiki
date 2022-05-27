@@ -48,7 +48,8 @@ Un determinato lavoro si intende completato quando:
 # Sezione Sprint #1
 
 ## Goal
-Durante questo Sprint il nostro goal è presentare un’applicativo web funzionante, con relativa documentazione, che comprenda le funzionalità più importanti. In particolare il sistema di gestione degli utenti (quindi la creazione di un account e i meccanismi di login/logout) e degli annunci, per garantire l’utilizzo base dell’app. Quest’ultimo obiettivo comprende la possibilità di pubblicare un annuncio, di rispondervi e di vedere quelli disponibili. Le user story che vogliamo portare a termine sono le prime 8 in ordine di importanza (elenco ordinato presente nella Milestone#4).  
+Durante questo Sprint il nostro goal è presentare un’applicativo web funzionante, con relativa documentazione, che comprenda le funzionalità più importanti. In particolare il sistema di gestione degli utenti (quindi la creazione di un account e i meccanismi di login/logout) e degli annunci, per garantire l’utilizzo base dell’app. Quest’ultimo obiettivo comprende la possibilità di pubblicare un annuncio, di rispondervi e di vedere quelli disponibili. 
+Le user story che vogliamo portare a termine sono le prime 8 in ordine di importanza (elenco ordinato presente nella Milestone#4).  
 
 
 ## Sprint Planning
