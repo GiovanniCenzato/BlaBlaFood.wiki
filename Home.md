@@ -73,7 +73,8 @@ In generale siamo riusciti a collaborare in maniera efficace tenendoci in contat
 # Sezione Sprint #2
 
 ## Goal
---da scrivere
+L'obbiettivo da noi prefissato durante il secondo sprint è quello di portare a termine le User Story prestabilite all'inizio del progetto. Quindi vogliamo rendere possibile modificare il proprio account e gli annunci relativi ad esso, sarà essenziale l'implementazione di una modalità per l'acquisto dei pasti. Infine implementeremo la possibilità di recensire gli utenti in base all'esperienza fornita, in maniera tale da avere un sistema di LevelUp del profilo e poter visualizzare i feedback ricevuti.
+Le user story che vogliamo portare a termine sono dalla numero 9 alla 16 in ordine di importanza (elenco ordinato presente nella Milestone#4).  
 
 ## Sprint Planning
 Commenti
