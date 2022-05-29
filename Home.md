@@ -63,7 +63,7 @@ Il prototipo su cui abbiamo lavorato possiede tutte le features descritte nel go
 Prevediamo che le user stories mancanti saranno un’estensione di ciò che abbiamo già prodotto e finalizzeranno il progetto in maniera totale.
 
 ## Product BackLog refinement
-Il backlog non ha subito grandi modifiche durante questo sprint in quanto è stato analizzato approfonditamente nella parte iniziale. Infatti le user stories su cui abbiamo ancora alcuni dubbi rappresentano parti meno essenziali della web app su cui ci concentreremo durante il secondo sprint.
+Il backlog non ha subito grandi modifiche durante questo sprint in quanto è stato analizzato approfonditamente nella parte iniziale. Infatti le user stories su cui abbiamo ancora alcuni dubbi rappresentano parti meno essenziali della web app, su di cui ci concentreremo durante il secondo sprint.
 Gli aspetti su cui abbiamo più discusso sono di natura grafica come il fatto di unire in un’unica pagina i form di accesso e registrazione utente e altre piccole accortezze come i campi da richiedere durante la compilazione del form per la creazione dell’annuncio.
 
 ## Sprint Retrospective
