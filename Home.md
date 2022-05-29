@@ -18,7 +18,7 @@ Il nostro progetto si basa sulla progettazione di una web app dove è possibile 
 
 [Backlog](https://docs.google.com/spreadsheets/d/1Mkq0kpk8K_n4UIf7wJa3c3Z0arZav3nGYQzsjbVTN8w/edit?usp=sharing)
 
-[Test Cases](https://docs.google.com/spreadsheets/d/1ibpbQ8pTp4-JbH0tQnFGFXxjbX8zhCF06jXRFf5MqDs/edit?usp=sharing)
+[Test Cases](https://docs.google.com/spreadsheets/d/1wODDeM7mbLsy9Z-n6Ed5Z5yjNu7sR0SOnQPboryhhIk/edit?usp=sharing)
 
 # Sezione Generale
 ## Organizzazione repo
@@ -56,7 +56,7 @@ Le user story che vogliamo portare a termine sono le prime 8 in ordine di import
 Durante il meeting per la pianificazione dello sprint abbiamo analizzato i dettagli di ogni singola User Story cercando di capire come realizzarla e stimando assieme l’effort di ognuna, in termine di story points. Inizialmente abbiamo pianificato le ore di lavoro che avremmo avuto a disposizione durante lo Sprint, poi abbiamo dato una definizione di ‘Done’ e ‘Sprint Goal’ in modo tale da specificare come e cosa vogliamo portare a termine alla fine di questo Sprint. Dopo aver discusso e chiarito tutti i nostri dubbi abbiamo steso il documento [Backlog](https://docs.google.com/spreadsheets/d/1Mkq0kpk8K_n4UIf7wJa3c3Z0arZav3nGYQzsjbVTN8w/edit?usp=sharing) dove si può visionare la tabella di Product Backlog completa, lo Sprint Backlog e la Burndown Chart.
 
 ## Test cases
-Link al documento contenente i test cases per lo Sprint#1: [Test Cases](https://docs.google.com/spreadsheets/d/1ibpbQ8pTp4-JbH0tQnFGFXxjbX8zhCF06jXRFf5MqDs/edit?usp=sharing)
+Link al documento contenente i test cases per lo Sprint#1: [Test Cases](https://docs.google.com/spreadsheets/d/1wODDeM7mbLsy9Z-n6Ed5Z5yjNu7sR0SOnQPboryhhIk/edit?usp=sharing)
 
 ## Sprint review
 Il prototipo su cui abbiamo lavorato possiede tutte le features descritte nel goal di questo sprint. Siamo riusciti a valutare in modo accurato il lavoro richiesto e non abbiamo avanzato tempo per lavorare su altri task. La demo che abbiamo realizzato sa così rispecchiare, sia da un punto tecnico che grafico, l'uso complessivo della nostra web app inteso nel backlog.
