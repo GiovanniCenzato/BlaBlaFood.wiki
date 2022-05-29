@@ -80,10 +80,10 @@ Le user story che vogliamo portare a termine sono dalla numero 9 alla 16 in ordi
 ## Sprint Planning
 Commenti
 
-[Link A Sprint BackLog]()
+[Link A Sprint BackLog](https://docs.google.com/spreadsheets/d/1Mkq0kpk8K_n4UIf7wJa3c3Z0arZav3nGYQzsjbVTN8w/edit?usp=sharing)
 
 ## Test cases
-Link al documento contenente i test cases per lo Sprint#2: [Test Cases]()
+Link al documento contenente i test cases per lo Sprint#2: [Test Cases](https://docs.google.com/spreadsheets/d/1ibpbQ8pTp4-JbH0tQnFGFXxjbX8zhCF06jXRFf5MqDs/edit?usp=sharing)
 
 ## Sprint review
 --da commentare
