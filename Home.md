@@ -18,7 +18,7 @@ Il nostro progetto si basa sulla progettazione di una web app dove è possibile 
 
 [Backlog](https://docs.google.com/spreadsheets/d/1Mkq0kpk8K_n4UIf7wJa3c3Z0arZav3nGYQzsjbVTN8w/edit?usp=sharing)
 
-[Test Cases](https://docs.google.com/spreadsheets/d/1wODDeM7mbLsy9Z-n6Ed5Z5yjNu7sR0SOnQPboryhhIk/edit?usp=sharing)
+[Test Cases Sprint#1](https://docs.google.com/spreadsheets/d/1wODDeM7mbLsy9Z-n6Ed5Z5yjNu7sR0SOnQPboryhhIk/edit?usp=sharing)
 
 # Sezione Generale
 ## Organizzazione repo
@@ -74,16 +74,13 @@ In generale siamo riusciti a collaborare in maniera efficace tenendoci in contat
 # Sezione Sprint #2
 
 ## Goal
-L'obbiettivo da noi prefissato durante il secondo sprint è quello di portare a termine le User Story prestabilite all'inizio del progetto. Quindi vogliamo rendere possibile modificare il proprio account e gli annunci relativi ad esso, sarà essenziale l'implementazione di una modalità per l'acquisto dei pasti. Infine implementeremo la possibilità di recensire gli utenti in base all'esperienza fornita, in maniera tale da avere un sistema di LevelUp del profilo e poter visualizzare i feedback ricevuti.
-Le user story che vogliamo portare a termine sono dalla numero 9 alla 16 in ordine di importanza (elenco ordinato presente nella Milestone#4).  
+L'obbiettivo da noi prefissato durante il secondo sprint è quello di portare a termine le User Story prestabilite all'inizio del progetto. Quindi vogliamo rendere possibile modificare il proprio account e gli annunci relativi ad esso, sarà essenziale l'implementazione di una modalità per l'acquisto dei pasti. Infine implementeremo la possibilità di recensire gli utenti in base all'esperienza fornita, in maniera tale da avere un sistema di LevelUp del profilo e poter visualizzare i feedback ricevuti.Le user story che vogliamo portare a termine sono dalla numero 9 alla 16 in ordine di importanza (elenco ordinato presente nella Milestone#4). Inoltre, in aggiunta ai testing che saranno effettuati sulle User Story dello Sprint#2, saranno completati i Test Cases delle User Story appartenenti allo Sprint#1.
 
 ## Sprint Planning
-Commenti
-
-[Link A Sprint BackLog](https://docs.google.com/spreadsheets/d/1Mkq0kpk8K_n4UIf7wJa3c3Z0arZav3nGYQzsjbVTN8w/edit?usp=sharing)
+La pianificazione di questo Sprint è avvenuta online in quanto risultava difficoltoso un incontro frontale tra tutti noi. Attraverso alcune ricerche siamo venuti a conoscienza di una tecnica chiamata Story Mapping, ossia un metodo efficace per visualizzare in maniera chiara ogni componente del product backlog, abbiamo cosi deciso di realizzarla per affrontare al meglio questo secondo Sprint. In seguito abbiamo verificato che tutte le User Story scelte in precedenza risultassero adatte e esaustive, avendo un riscontro positivo, cosi abbiamo ricalcolato le ore di lavoro che avremmo avuto a disposizione e abbiamo esteso il documento di [BackLog](https://docs.google.com/spreadsheets/d/1Mkq0kpk8K_n4UIf7wJa3c3Z0arZav3nGYQzsjbVTN8w/edit?usp=sharing) inserendo la sezione relativa allo Sprint#2. L'esperienza ottenuta in seguito allo Sprint#1 ci ha aiutato a suddivere il lavoro più velocemente, soprattutto grazie al fatto di aver prefissato in precedenza la definizione di 'Done'. 
 
 ## Test cases
-Link al documento contenente i test cases per lo Sprint#2: [Test Cases](https://docs.google.com/spreadsheets/d/1ibpbQ8pTp4-JbH0tQnFGFXxjbX8zhCF06jXRFf5MqDs/edit?usp=sharing)
+Link al documento contenente i test cases relativi allo Sprint#2, ossia espansione dei test cases dello Sprint#1 : [Test Cases](https://docs.google.com/spreadsheets/d/1ibpbQ8pTp4-JbH0tQnFGFXxjbX8zhCF06jXRFf5MqDs/edit?usp=sharing)
 
 ## Sprint review
 --da commentare
