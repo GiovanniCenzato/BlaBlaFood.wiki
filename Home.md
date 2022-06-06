@@ -83,13 +83,27 @@ La pianificazione di questo Sprint è avvenuta online in quanto risultava diffic
 Link al documento contenente i test cases relativi allo Sprint#2, ossia espansione dei test cases dello Sprint#1 : [Test Cases](https://docs.google.com/spreadsheets/d/1ibpbQ8pTp4-JbH0tQnFGFXxjbX8zhCF06jXRFf5MqDs/edit?usp=sharing)
 
 ## Sprint review
---da commentare
+Il secondo sprint è andato leggermente peggio del precedente, principalmente per via di stime erronee del tempo da impiegarvi.
+Infatti, l'implementazione delle nuove user stories e la fase di test hanno preso più tempo del previsto, trovandoci a dover scegliere a cosa dare la precedenza e cosa lasciare indietro.
+Per questo motivo, non siamo riusciti ad implementare "Modifica dell'annuncio", "Sistema di pagamento" e "Filtri di ricerca avanzati".
+"Modifica dell'annuncio" e "Filtri di ricerca avanzati" richiedevano un'implementazione più raffinata della gestione delle date, degli orari, delle location e del modo in cui vengono cercati gli annunci nel database, che sarebbe costato più ore di quante previste e sarebbe stato per noi proibitivo.
+Per quanto riguarda il "Sistema di pagamento", ci siamo trovati a fare i conti con una logica della webapp che ci metteva in difficoltà: la necessità di una conferma per la prenotazione, feature che trovavamo necessaria, rendeva difficile inserire un sistema per pagare senza l'implementazione di un qualche sistema di notifica. In particolare, nel momento in cui un utente si prenota deve attendere la conferma dell'utente per essere effettivamente prenotato, quindi ci chiedevamo dove inserire il pagamento. Le alternative a cui abbiamo pensato sono:
+
+- Far pagare l'utente nel momento in cui si prenota attraverso PayPal. Il servizio è semplice da implementare e consente il rimborso, ma non ci sembrava una buona idea fare dei pagamenti in anticipo senza la certezza di avere il piatto richiesto.
+
+- Far pagare l'utente una volta confermato il posto. Sarebbe stato utile un sistema di notifica che avvisasse l'utente dell'avvenuta conferma e che lo invitasse dunque a pagare per il piatto, ma anche così abbiamo ritenuto che una prenotazione in tre passaggi (first attempt, conferma, pagamento) risultasse troppo verbosa per un'app che ha tra gli scopi la semplicità di utilizzo.
+
+Abbiamo deciso quindi di dare precedenza allo sviluppo delle altre user stories per non rimanere bloccati e di rimandare al prossimo sprint quest'implementazione, poichè al momento attuale gli utenti possono comunque dare un prezzo al loro annuncio e scambiarsi soldi in contanti.
+  
+Per quanto riguarda invece "Filtri di ricerca avanzati", ci siamo accorti che lavorare con le date e gli indirizzi è più complesso del previsto, e allo stesso modo ci risultava difficile implementare le due cose senza lasciare indietro altro. Al momento, gli utenti possono visualizzare sulla mappa gli annunci vicini a loro, e verificarne la data direttamente dalla pagina principale, quindi con un piccolo sforzo in più di quanto sarebbe stato con un filtro di ricerca apposito.
+
+Infine, per quanto riguarda "Modifica dell'annnuncio", era una delle ultime user stories rimaste da completare, ma per cattiva gestione del tempo o organizzazione problematica dell'ultimo periodo non siamo stati in grado. Al momento, se un utente si accorge di aver fatto un errore nell'annuncio può comunque evitare di confermare le persone che lo prenotano. È una soluzione "toppa" indubbiamente e non mantenibile nel lungo termine, ma per il momento non intacca le funzionalità dell'applicazione. 
 
 ## Product BackLog refinement
 --da scrivere
 
 ## Sprint Retrospective
---da scrivere
+
 
 # Sezione Finale
 
