@@ -100,7 +100,14 @@ Per quanto riguarda invece "Filtri di ricerca avanzati", ci siamo accorti che la
 Infine, per quanto riguarda "Modifica dell'annnuncio", era una delle ultime user stories rimaste da completare, ma per cattiva gestione del tempo o organizzazione problematica dell'ultimo periodo non siamo stati in grado. Al momento, se un utente si accorge di aver fatto un errore nell'annuncio può comunque evitare di confermare le persone che lo prenotano. È una soluzione "toppa" indubbiamente e non mantenibile nel lungo termine, ma per il momento non intacca le funzionalità dell'applicazione. 
 
 ## Product BackLog refinement
---da scrivere
+Un possibile terzo sprint comporterebbe la rivisitazione delle user stories che, per mancanza di tempo, non siamo ancora riusciti a implementare. La sezione precedente contiene una sintesi dei motivi di questo ritardo. 
+Il sistema di pagamento, in particolare, è un aspetto che ha bisogno di una riflessione più profonda prima di essere implementato. Infatti ancora prima di inserire il meccanismo di pagamento nella web app, bisognerebbe considerare le piattaforme e servizi più efficaci che garantiscano i seguenti vantaggi:
+* sicurezza, per evitare truffe o accrediti imprevisti
+* chiarezza, per sapere chi sono i beneficiari del pagamento
+* semplicità e velocità
+
+Un passaggio importante di questo progetto sarebbe il porting dall'applicazione web ad un'app per smartphone. Da parte dell'utente finale appare più naturale l'uso di questo servizio attraverso un'app in quanto un browser è meno efficace per navigare tra le diverse sezioni, tenendo conto della grandezza ridotta dello schermo.
+Questo processo richiederebbe molto tempo ed un team più specializzato in programmazione per mobile, ma si tratterebbe del passaggio successivo una volta completata del tutto la web app.
 
 ## Sprint Retrospective
 
