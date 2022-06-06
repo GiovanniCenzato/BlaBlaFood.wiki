@@ -108,7 +108,7 @@ Il sistema di pagamento, in particolare, è un aspetto che ha bisogno di una rif
 * chiarezza, per sapere chi sono i beneficiari del pagamento
 * semplicità e velocità
 
-Un passaggio importante di questo progetto sarebbe il porting dall'applicazione web ad un'app per smartphone. Da parte dell'utente finale appare più naturale l'uso di questo servizio attraverso un'app in quanto un browser è meno efficace per navigare tra le diverse sezioni, tenendo conto della grandezza ridotta dello schermo.
+Un passaggio importante di questo progetto sarebbe il porting dall'applicazione web ad un'app per smartphone. Da parte dell'utente finale apparirebbe più naturale l'uso di questo servizio attraverso un'app in quanto un browser è meno efficace per navigare tra le diverse sezioni, tenendo conto della grandezza ridotta dello schermo.
 Questo processo richiederebbe molto tempo ed un team più specializzato in programmazione per mobile, ma si tratterebbe del passaggio successivo una volta completata del tutto la web app.
 
 ## Sprint Retrospective
