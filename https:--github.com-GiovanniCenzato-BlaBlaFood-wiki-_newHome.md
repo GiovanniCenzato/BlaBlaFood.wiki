@@ -20,6 +20,8 @@ Il nostro progetto si basa sulla progettazione di una web app dove è possibile 
 
 [Test Cases Sprint#1](https://docs.google.com/spreadsheets/d/1wODDeM7mbLsy9Z-n6Ed5Z5yjNu7sR0SOnQPboryhhIk/edit?usp=sharing)
 
+[Heroku](https://blablafoodis2.herokuapp.com/)
+
 # Sezione Generale
 ## Organizzazione repo
 Nella Repository sono presenti due cartelle: ‘app’ e ‘public’.
