@@ -81,6 +81,12 @@ L'obiettivo da noi prefissato durante il secondo sprint è quello di portare a t
 ## Sprint Planning
 La pianificazione di questo Sprint è avvenuta online in quanto risultava difficoltoso un incontro frontale tra tutti noi. Attraverso alcune ricerche siamo venuti a conoscenza di una tecnica chiamata Story Mapping, ossia un metodo efficace per visualizzare in maniera chiara ogni componente del product backlog, abbiamo così deciso di realizzarla per affrontare al meglio questo secondo Sprint. In seguito abbiamo verificato che tutte le User Story scelte in precedenza risultassero adatte e esaustive, avendo un riscontro positivo, così abbiamo ricalcolato le ore di lavoro che avremmo avuto a disposizione e abbiamo esteso il documento di [BackLog](https://docs.google.com/spreadsheets/d/1Mkq0kpk8K_n4UIf7wJa3c3Z0arZav3nGYQzsjbVTN8w/edit?usp=sharing) inserendo la sezione relativa allo Sprint#2. L'esperienza ottenuta in seguito allo Sprint#1 ci ha aiutato a suddivere il lavoro più velocemente, soprattutto grazie al fatto di aver prefissato in precedenza la definizione di 'Done'. 
 
+## User Stories
+
+![image](https://user-images.githubusercontent.com/33253698/172481483-093dece3-ff2e-4299-b640-e9c66981f2b4.png)
+![image](https://user-images.githubusercontent.com/33253698/172481509-2221d826-dbde-4195-9476-49d4ac2b892a.png)
+
+
 ## Test cases
 Link al documento contenente i test cases relativi allo Sprint#2, ossia espansione dei test cases dello Sprint#1 : [Test Cases](https://docs.google.com/spreadsheets/d/1ibpbQ8pTp4-JbH0tQnFGFXxjbX8zhCF06jXRFf5MqDs/edit?usp=sharing)
 
@@ -121,6 +127,8 @@ Tuttavia in questo Sprint abbiamo approfondito le nostre competenze e messo in p
 
 ## Diagramma infrastrutturale del deploy
 ![photo_2022-06-07_11-05-56](https://user-images.githubusercontent.com/104999932/172363137-22fe3e75-acc7-46be-b410-6de255fffdaf.jpg)
+L'infrastruttura utilizzata è relativamente semplice: il browser si interfaccia con la parte di frontend, che dialoga a sua volta attraverso REST con le API, che a loro volta si interfacciano con il database MongoDB.
+Per la parte di continous integration abbiamo utilizzato github actions, ma purtroppo abbiamo riscontrato dei problemi nel funzionamento.
 
 ## Conclusioni
 Nonostante le difficoltà e la quantità di tempo necessario per implementarlo, il progetto ci ha coinvolto molto positivamente, soprattutto perche per alcuni componenti del gruppo questa è stata la prima esperienza di sviluppo frontend e backend di una webapp. Tutto il processo di produzione ha messo in evidenza quante siano le conoscenze necessarie a presentare un prodotto funzionante per un possibile cliente, come la configurazione di un database, l'implementazione di APIs, lo sviluppo dell'interfaccia grafica, la programmazione in javascript, gli incontri scrum e la documentazione tecnica. Questi sono solo alcuni esempi di ciò che abbiamo messo in pratica durante queste quattro settimane. Possiamo affermare che questa esperienza ci ha fatto davvero capire cosa significa lavorare in un team e ci aiuterà sicuramente in futuro ad affrontare in maniera più metodica ciò che il mercato del lavoro avrà da offrire.
