@@ -119,10 +119,14 @@ Questo processo richiederebbe molto tempo ed un team più specializzato in progr
 
 ## Sprint Retrospective
 Durante queste due settimane è accaduto spesso che qualche attività richiedesse più tempo del previsto. Il testing delle api, dei collegamenti tra le pagine e l'UI hanno svelato diverse problematiche che hanno rallentato di molto i nostri progressi. La documentazione inoltre ha richiesto una particolare attenzione nel rispettare il modello discusso in lezione. I test cases hanno subito diverse revisioni proprio perchè abbiamo avuto molti dubbi sul loro formato e dipendenze reciproche.
+
 Dal lato positivo tuttavia in questo sprint abbiamo messo in pratica ciò che abbiamo imparato in quello precedente: abbiamo imparato a comunicare efficacemente per dividerci il carico di lavoro e le user stories erano ordinate cosicchè potessimo implementare in maniera più progressiva le funzionalità della web app. Per questo motivo abbiamo utilizzato meglio il sistema di branching di GitHub, strumento sul quale abbiamo accumulato una buona esperienza e praticità.
 
 # Sezione Finale
 
 ## Diagramma infrastrutturale del deploy
+![photo_2022-06-07_11-05-56](https://user-images.githubusercontent.com/104999932/172363137-22fe3e75-acc7-46be-b410-6de255fffdaf.jpg)
 
 ## Conclusioni
+Nonostante le difficoltà il progetto ci ha coinvolto positivamente e ha messo in evidenza quante sono le conoscenze necessarie a presentare un prodotto complesso e soprattutto utile ad un possibile cliente.
+Configurazione di un database, implementazione di APIs, sviluppo dell'interfaccia grafica, programmazione in javascript, incontri scrum e documentazione tecnica sono solo alcuni esempi di ciò che abbiamo messo in pratica durante queste quattro settimane. Questa esperienza ci aiuterà sicuramente in futuro ad affrontare in maniera più metodica ciò che il mercato del lavoro ha da offrirci, anche se non ci specializzeremo in sviluppo di web app.
