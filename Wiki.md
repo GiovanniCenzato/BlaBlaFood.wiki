@@ -118,7 +118,8 @@ Un passaggio importante di questo progetto sarebbe il porting dall'applicazione 
 Questo processo richiederebbe molto tempo ed un team più specializzato in programmazione per mobile, ma si tratterebbe del passaggio successivo una volta completata del tutto la web app.
 
 ## Sprint Retrospective
-
+Durante queste due settimane è accaduto spesso che qualche attività richiedesse più tempo del previsto. Il testing delle api, dei collegamenti tra le pagine e l'UI hanno svelato diverse problematiche che hanno rallentato di molto i nostri progressi. La documentazione inoltre ha richiesto una particolare attenzione nel rispettare il modello discusso in lezione. I test cases hanno subito diverse revisioni proprio perchè abbiamo avuto molti dubbi sul loro formato e dipendenze reciproche.
+Dal lato positivo tuttavia in questo sprint abbiamo messo in pratica ciò che abbiamo imparato in quello precedente: abbiamo imparato a comunicare efficacemente per dividerci il carico di lavoro e le user stories erano ordinate cosicchè potessimo implementare in maniera più progressiva le funzionalità della web app. Per questo motivo abbiamo utilizzato meglio il sistema di branching di GitHub, strumento sul quale abbiamo accumulato una buona esperienza e praticità.
 
 # Sezione Finale
 
