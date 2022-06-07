@@ -24,7 +24,7 @@ Il nostro progetto si basa sulla progettazione di una web app dove è possibile 
 
 # Sezione Generale
 ## Organizzazione repo
-Nella Repository sono presenti due cartelle: ‘app’ e ‘public’.
+Abbiamo deciso di creare un'unica repository che contenesse front-end e back-end, in quanto suddividere queste in due repository a se stanti non ci avrebbe portato particolari benefici. Nel momento in cui la web app risulterà piu ingombrate valuteremo la suddivisione della repo. Quando il progetto  Nella Repository sono presenti due cartelle: ‘app’ e ‘public’.
 In ‘app’ ci sono i file che compongono il back end e troviamo al suo interno altre due cartelle: ‘api’, contenente le api della web app, e ‘models’, contenente i file javascript che rappresentano i modelli che verranno in seguito caricati sul database.
 Invece all’interno della cartella ‘public’ sono presenti i  file html che servono da front end.
 
@@ -85,10 +85,10 @@ La pianificazione di questo Sprint è avvenuta online in quanto risultava diffic
 Link al documento contenente i test cases relativi allo Sprint#2, ossia espansione dei test cases dello Sprint#1 : [Test Cases](https://docs.google.com/spreadsheets/d/1ibpbQ8pTp4-JbH0tQnFGFXxjbX8zhCF06jXRFf5MqDs/edit?usp=sharing)
 
 ## Sprint review
-Il secondo sprint è andato leggermente peggio del precedente, principalmente per via di stime erronee del tempo da impiegarvi.
-Infatti, l'implementazione delle nuove user stories e la fase di test hanno preso più tempo del previsto, trovandoci a dover scegliere a cosa dare la precedenza e cosa lasciare indietro.
-Per questo motivo, non siamo riusciti ad implementare "Modifica dell'annuncio", "Sistema di pagamento" e "Filtri di ricerca avanzati".
-"Modifica dell'annuncio" e "Filtri di ricerca avanzati" richiedevano un'implementazione più raffinata della gestione delle date, degli orari, delle location e del modo in cui vengono cercati gli annunci nel database, che sarebbe costato più ore di quante previste e sarebbe stato per noi proibitivo.
+La realizzazione dei task del secondo sprint non è stata totale in quanto abbiamo stiamto erroneamente del tempo da impiegarvi.
+Infatti, l'implementazione delle nuove user stories e la fase di testing hanno preso più tempo del previsto, trovandoci a dover scegliere a cosa dare la precedenza e cosa rimandare ad un futuro sprint.
+Per questo motivo, abbiamo deciso di rimandare l'implementazione di "Modifica dell'annuncio", "Sistema di pagamento" e "Filtri di ricerca avanzati".
+"Modifica dell'annuncio" e "Filtri di ricerca avanzati" richiedevano un'implementazione più raffinata della gestione delle date, degli orari, delle location e del modo in cui vengono cercati gli annunci nel database, che sarebbe costato più ore di quante previste e quindi sarebbe stato per noi proibitivo.
 Per quanto riguarda il "Sistema di pagamento", ci siamo trovati a fare i conti con una logica della webapp che ci metteva in difficoltà: la necessità di una conferma per la prenotazione, feature che trovavamo necessaria, rendeva difficile inserire un sistema per pagare senza l'implementazione di un qualche sistema di notifica. In particolare, nel momento in cui un utente si prenota deve attendere la conferma dell'utente per essere effettivamente prenotato, quindi ci chiedevamo dove inserire il pagamento. Le alternative a cui abbiamo pensato sono:
 
 - Far pagare l'utente nel momento in cui si prenota attraverso PayPal. Il servizio è semplice da implementare e consente il rimborso, ma non ci sembrava una buona idea fare dei pagamenti in anticipo senza la certezza di avere il piatto richiesto.
@@ -97,30 +97,25 @@ Per quanto riguarda il "Sistema di pagamento", ci siamo trovati a fare i conti c
 
 Abbiamo deciso quindi di dare precedenza allo sviluppo delle altre user stories per non rimanere bloccati e di rimandare al prossimo sprint quest'implementazione, poichè al momento attuale gli utenti possono comunque dare un prezzo al loro annuncio e scambiarsi soldi in contanti.
   
-Per quanto riguarda invece "Filtri di ricerca avanzati", ci siamo accorti che lavorare con le date e gli indirizzi è più complesso del previsto, e allo stesso modo ci risultava difficile implementare le due cose senza lasciare indietro altro. Al momento, gli utenti possono visualizzare sulla mappa gli annunci vicini a loro, e verificarne la data direttamente dalla pagina principale, quindi con un piccolo sforzo in più di quanto sarebbe stato con un filtro di ricerca apposito.
+Per quanto riguarda invece "Filtri di ricerca avanzati", ci siamo accorti che lavorare con le date e gli indirizzi è più complesso del previsto, e allo stesso modo ci risultava difficile implementare le due cose senza lasciare indietro altro. Al momento, gli utenti possono visualizzare sulla mappa gli annunci vicini a loro, e verificarne la data direttamente dalla pagina principale, quindi con un piccolo sforzo in più di quanto sarebbe stato con un filtro di ricerca apposito, ma comunque sono visualizzabili tutte le informazioni delgli annunci.
 
-Infine, per quanto riguarda "Modifica dell'annnuncio", era una delle ultime user stories rimaste da completare, ma per cattiva gestione del tempo o organizzazione problematica dell'ultimo periodo non siamo stati in grado. Al momento, se un utente si accorge di aver fatto un errore nell'annuncio può comunque evitare di confermare le persone che lo prenotano. È una soluzione "toppa" indubbiamente e non mantenibile nel lungo termine, ma per il momento non intacca le funzionalità dell'applicazione. 
-
-Per quanto riguarda i test invece, ci sono stati problemi importanti anche dal quel punto di vista, questa volta non tanto per sottostima del numero di ore da spenderci quanto sottostima della difficoltà di risoluzione di problemi che son venuti a crearsi.
-In particolare, il controllo del token non riusciva in alcun modo a funzionare, e quindi pur passando un token firmato nei test che richiedevano ce ne fosse uno, la response era 302. Presumibilmente, la funzione next() non veniva chiamata per qualche ragione, poichè abbiamo appurato che il token venisse controllato e fosse giusto; da quel momento in poi però, sembrava come se ci fosse un problema nel "reindirizzamento" (tokenChecker è una funzione middleware) perchè veniva appunto ritornato 302 come status code.
-
-Abbaimo provato in diversi modi: firmare il token in modo diverso, con dati diversi, effettuare le connesioni al database in un altro modo per i test, aumentare il timeout di testing, addirittura modificare l'implementazione del token checking e il modo in cui il middleware veniva chiamato, ma senza ottenere alcun risultato.
-Abbiamo deciso comunque di aggiungere la continous integration su github, in prospettiva che i test siano la priorità per il prossimo sprint.
+Infine, per quanto riguarda "Modifica dell'annnuncio", era una delle ultime user stories rimaste da completare, ma a causa di un erronea estimate dei task non abbiamo avut il tempo di implementarla. Al momento, se un utente si accorge di aver fatto un errore nell'annuncio può comunque evitare di confermare le persone che lo prenotano. È una soluzione "toppa" indubbiamente e non mantenibile nel lungo termine, ma per il momento non intacca le funzionalità dell'applicazione. 
 
 ## Product BackLog refinement
 Un possibile terzo sprint comporterebbe la rivisitazione delle user stories che, per mancanza di tempo, non siamo ancora riusciti a implementare. La sezione precedente contiene una sintesi dei motivi di questo ritardo. 
 Il sistema di pagamento, in particolare, è un aspetto che ha bisogno di una riflessione più profonda prima di essere implementato. Infatti ancora prima di inserire il meccanismo di pagamento nella web app, bisognerebbe considerare le piattaforme e servizi più efficaci che garantiscano i seguenti vantaggi:
 * sicurezza, per evitare truffe o accrediti imprevisti
 * chiarezza, per sapere chi sono i beneficiari del pagamento
-* semplicità e velocità
+* semplicità
+* velocità
 
-Un passaggio importante di questo progetto sarebbe il porting dall'applicazione web ad un'app per smartphone. Da parte dell'utente finale apparirebbe più naturale l'uso di questo servizio attraverso un'app in quanto un browser è meno efficace per navigare tra le diverse sezioni, tenendo conto della grandezza ridotta dello schermo.
-Questo processo richiederebbe molto tempo ed un team più specializzato in programmazione per mobile, ma si tratterebbe del passaggio successivo una volta completata del tutto la web app.
+Un passaggio importante di questo progetto sarebbe il porting della web application ad un'applicazione per smartphone. Dal punto di vista dell'utente finale risulterebbe comodo l'utilizzo di questo servizio attraverso un'app fruibile dal telefono.
+Tale processo richiederebbe un tempo maggiore ed un team piu specializzato in programmazione mobile.
 
 ## Sprint Retrospective
-Durante queste due settimane è accaduto spesso che qualche attività richiedesse più tempo del previsto. Il testing delle api, dei collegamenti tra le pagine e l'UI hanno svelato diverse problematiche che hanno rallentato di molto i nostri progressi. La documentazione inoltre ha richiesto una particolare attenzione nel rispettare il modello discusso in lezione. I test cases hanno subito diverse revisioni proprio perchè abbiamo avuto molti dubbi sul loro formato e dipendenze reciproche.
+Durante questo secondo Sprint è accaduto spesso che le attività richiedessero più tempo del previsto, come per esempio: lo sviluppo delle UI, il mal funzionamento dei collegamenti tra pagine e i testing delle api. La documentazione inoltre ha richiesto una particolare attenzione nel rispettare il modello discusso a lezione.
 
-Dal lato positivo tuttavia in questo sprint abbiamo messo in pratica ciò che abbiamo imparato in quello precedente: abbiamo imparato a comunicare efficacemente per dividerci il carico di lavoro e le user stories erano ordinate cosicchè potessimo implementare in maniera più progressiva le funzionalità della web app. Per questo motivo abbiamo utilizzato meglio il sistema di branching di GitHub, strumento sul quale abbiamo accumulato una buona esperienza e praticità.
+Tuttavia in questo Sprint abbiamo approfondito le nostre competenze e messo in pratica quelle apprese durante quello precedente. Abbiamo comunicato in maniera piu efficace, in modo tale da rendere piu snella la suddivisione del lavoro e dei task. Dopo il primo sprint abbiamo capito come approcciarci ai diversi task, i punti di forza di ogni componente del gruppo e abbiamo cercato di sfruttare queste due cose al meglio.
 
 # Sezione Finale
 
@@ -128,5 +123,4 @@ Dal lato positivo tuttavia in questo sprint abbiamo messo in pratica ciò che ab
 ![photo_2022-06-07_11-05-56](https://user-images.githubusercontent.com/104999932/172363137-22fe3e75-acc7-46be-b410-6de255fffdaf.jpg)
 
 ## Conclusioni
-Nonostante le difficoltà il progetto ci ha coinvolto positivamente e ha messo in evidenza quante sono le conoscenze necessarie a presentare un prodotto complesso e soprattutto utile ad un possibile cliente.
-Configurazione di un database, implementazione di APIs, sviluppo dell'interfaccia grafica, programmazione in javascript, incontri scrum e documentazione tecnica sono solo alcuni esempi di ciò che abbiamo messo in pratica durante queste quattro settimane. Questa esperienza ci aiuterà sicuramente in futuro ad affrontare in maniera più metodica ciò che il mercato del lavoro ha da offrirci, anche se non ci specializzeremo in sviluppo di web app.
+Nonostante le difficoltà e la quantità di tempo necessario per implementarlo, il progetto ci ha coinvolto molto positivamente, soprattutto perche per alcuni componenti del gruppo questa è stata la prima esperienza di sviluppo frontend e backend di una webapp. Tutto il processo di produzione ha messo in evidenza quante siano le conoscenze necessarie a presentare un prodotto funzionante per un possibile cliente, come la configurazione di un database, l'implementazione di APIs, lo sviluppo dell'interfaccia grafica, la programmazione in javascript, gli incontri scrum e la documentazione tecnica. Questi sono solo alcuni esempi di ciò che abbiamo messo in pratica durante queste quattro settimane. Possiamo affermare che questa esperienza ci ha fatto davvero capire cosa significa lavorare in un team e ci aiuterà sicuramente in futuro ad affrontare in maniera più metodica ciò che il mercato del lavoro ha da offrirci.
